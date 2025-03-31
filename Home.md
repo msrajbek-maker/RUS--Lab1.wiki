@@ -9,7 +9,7 @@
 # Razvoj ugradbenih sustava ak.god 2024./2025
 ## Tehničko veleučilište u Zagrebu
 
-# Mini alarmni sustav
+# Prekid sustava sa očitanjem vlažnosti i temperature zraka
 
 ##### Tim: Mario Šrajbek
 
